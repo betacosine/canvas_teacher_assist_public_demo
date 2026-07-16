@@ -1,0 +1,7 @@
+# Streamlit app configuration (committed — no secrets here).
+[theme]
+primaryColor = "#0b6efd"
+base = "light"
+
+[server]
+headless = true

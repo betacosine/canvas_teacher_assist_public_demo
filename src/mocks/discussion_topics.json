@@ -1,0 +1,28 @@
+[
+  {
+    "id": 8801,
+    "title": "Week 3: Operant vs. Classical Conditioning",
+    "message": "<p>Compare operant and classical conditioning. Give a real-world example of each and explain the mechanism at work.</p>",
+    "discussion_type": "threaded",
+    "posted_at": "2026-05-18T14:00:00Z",
+    "last_reply_at": "2026-05-24T19:31:22Z",
+    "require_initial_post": true,
+    "user_name": "Dr Cosley",
+    "read_state": "read",
+    "unread_count": 3,
+    "course_id": 5001
+  },
+  {
+    "id": 8802,
+    "title": "Week 4: Memory and Forgetting",
+    "message": "<p>Describe one model of memory and discuss a factor that contributes to forgetting.</p>",
+    "discussion_type": "threaded",
+    "posted_at": "2026-05-25T14:00:00Z",
+    "last_reply_at": "2026-05-30T08:12:05Z",
+    "require_initial_post": true,
+    "user_name": "Dr Cosley",
+    "read_state": "read",
+    "unread_count": 0,
+    "course_id": 5001
+  }
+]

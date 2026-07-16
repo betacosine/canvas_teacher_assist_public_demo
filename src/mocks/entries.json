@@ -1,0 +1,54 @@
+[
+  {
+    "id": 101,
+    "parent_id": null,
+    "user_id": 30011,
+    "user_name": "Maria Gonzalez",
+    "created_at": "2026-05-19T16:04:11Z",
+    "updated_at": "2026-05-19T16:04:11Z",
+    "rating_count": null,
+    "rating_sum": null,
+    "message": "<p>Classical conditioning pairs a neutral stimulus with one that already triggers a response, like Pavlov's dogs salivating to a bell. Operant conditioning changes behavior through consequences, such as a student studying more after getting a good grade. The main difference is that classical is about involuntary responses while operant is about voluntary behavior.</p>",
+    "read_state": "read",
+    "forced_read_state": false
+  },
+  {
+    "id": 102,
+    "parent_id": null,
+    "user_id": 30012,
+    "user_name": "James Whitfield",
+    "created_at": "2026-05-20T09:22:47Z",
+    "updated_at": "2026-05-20T09:22:47Z",
+    "rating_count": null,
+    "rating_sum": null,
+    "message": "<p>I think classical conditioning is best shown by feeling anxious when you hear a dentist's drill. Operant conditioning shows up when a dog sits for a treat. Consequences shape whether the behavior happens again, so reinforcement and punishment are the key mechanisms in operant conditioning.</p>",
+    "read_state": "read",
+    "forced_read_state": false
+  },
+  {
+    "id": 103,
+    "parent_id": null,
+    "user_id": 30013,
+    "user_name": "Aisha Patel",
+    "created_at": "2026-05-21T13:47:59Z",
+    "updated_at": "2026-05-21T13:47:59Z",
+    "rating_count": null,
+    "rating_sum": null,
+    "message": "<p>Classical conditioning happens automatically, like salivating when you smell food. Operant conditioning is deliberate because it depends on rewards and punishments that follow a behavior. A child cleaning their room to earn screen time is a good example of operant conditioning at work.</p>",
+    "read_state": "unread",
+    "forced_read_state": false
+  },
+  {
+    "id": 104,
+    "parent_id": null,
+    "user_id": 30014,
+    "user_name": "Daniel Osei",
+    "created_at": "2026-05-22T18:15:36Z",
+    "updated_at": "2026-05-22T18:15:36Z",
+    "rating_count": null,
+    "rating_sum": null,
+    "message": "<p>The difference I see is timing. In classical conditioning the stimulus comes before the response, while in operant conditioning the consequence comes after the behavior. An example of classical conditioning is a cat running to the kitchen when it hears a can opener.</p>",
+    "read_state": "unread",
+    "forced_read_state": false
+  }
+]

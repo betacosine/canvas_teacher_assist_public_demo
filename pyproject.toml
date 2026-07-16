@@ -1,0 +1,28 @@
+[project]
+name = "canvas-assist-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit>=1.30",
+    "requests>=2.31",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "anthropic>=0.40",
+    "beautifulsoup4>=4.12",
+    "pyyaml>=6.0",
+    "streamlit-authenticator==0.2.3",
+    "streamlit-quill>=0.0.3",
+    "streamlit-js-eval>=0.1.7",
+    "watchdog>=6.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
